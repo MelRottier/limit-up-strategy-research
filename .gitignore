@@ -20,3 +20,8 @@ __pycache__/
 *.log
 .tmp/
 tmp/
+
+# Duplicate full-backtest artifacts copied locally but not part of upgrade results
+data/upgrade_strategy_results/daily_*.csv
+data/upgrade_strategy_results/summary_full.json
+data/upgrade_strategy_results/trades_full.csv
