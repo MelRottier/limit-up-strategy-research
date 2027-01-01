@@ -1,0 +1,37 @@
+{
+  "upgrade_version": "v2",
+  "trade_count": 18619,
+  "base_trade_metrics": {
+    "trades": 18619,
+    "symbols": 4137,
+    "avg_return": 0.0023290861012795,
+    "median_return": -0.0032513134851138,
+    "win_rate": 0.4476609914603362,
+    "locked_rate": 0.11601052688114293
+  },
+  "base_daily_metrics": {
+    "days": 3815,
+    "arithmetic_daily": 0.0025330589411037517,
+    "non_compounded_return": 9.663619860310813,
+    "compound_return": 3832.713434365075,
+    "max_drawdown": -0.7133579244094015
+  },
+  "minute_validation": {
+    "files": [
+      "/root/autodl-tmp/quark-data/stock/1m/2024/2024-08.part-01.parquet"
+    ],
+    "status": "sample_only",
+    "matched_pairs": 16229,
+    "median_open_abs_pct": 0.0,
+    "median_high_abs_pct": 0.0,
+    "median_low_abs_pct": 0.0,
+    "median_close_abs_pct": 0.0,
+    "avg_minute_rows_per_symbol_day": 241.0
+  },
+  "artifacts": [
+    "parameter_sensitivity.csv",
+    "capacity_metrics.csv",
+    "rolling_metrics.csv",
+    "benchmark_metrics.csv"
+  ]
+}

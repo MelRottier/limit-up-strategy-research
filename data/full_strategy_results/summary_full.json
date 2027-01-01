@@ -1,0 +1,216 @@
+{
+  "strategy": "full_limitup_v1_no_future_signal",
+  "signal_rules": {
+    "close_at_up": "TRUE from same-day price_limits",
+    "amount_min": 10000000,
+    "avg20_amount_min": 10000000,
+    "volume_ratio_min": 1.2,
+    "price_min": 2,
+    "history_bars_min": 60,
+    "exclude_st": "announced ST start already effective by signal date",
+    "universe": "board in main/chinext/star/bse, list_date <= signal date, no future delist filter",
+    "top_n_per_day": 5
+  },
+  "execution": {
+    "entry": "next trading day open",
+    "exit": "next-day 5% stop if intraday low breaches, otherwise close",
+    "cost": "15 bps",
+    "locked_open": "reported separately, not used to create signal"
+  },
+  "portfolio": [
+    {
+      "mode": "optimistic",
+      "days": 3815,
+      "final_return": 3724.6864594861995,
+      "max_drawdown": -0.7257403143294087,
+      "avg_daily": 0.0025251907916830916
+    },
+    {
+      "mode": "conservative_open",
+      "days": 3812,
+      "final_return": 20397606614.244263,
+      "max_drawdown": -0.32940746968532153,
+      "avg_daily": 0.006659680550433867
+    }
+  ],
+  "annual": [
+    {
+      "calendar_year": 2011,
+      "trades": 686,
+      "symbols": 497,
+      "avg_net_return": 0.0044285908313858,
+      "median_net_return": 0.0044142843430093354,
+      "win_rate": 0.543731778425656,
+      "locked_open_rate": 0.06559766763848396
+    },
+    {
+      "calendar_year": 2012,
+      "trades": 1094,
+      "symbols": 717,
+      "avg_net_return": 0.0023454248185658523,
+      "median_net_return": -0.0015,
+      "win_rate": 0.4780621572212066,
+      "locked_open_rate": 0.12340036563071298
+    },
+    {
+      "calendar_year": 2013,
+      "trades": 1147,
+      "symbols": 807,
+      "avg_net_return": 0.006400153109639023,
+      "median_net_return": 0.0013985507246375164,
+      "win_rate": 0.5143853530950305,
+      "locked_open_rate": 0.1037489102005231
+    },
+    {
+      "calendar_year": 2014,
+      "trades": 1197,
+      "symbols": 820,
+      "avg_net_return": 0.0053961737900661165,
+      "median_net_return": 0.0028103448275862987,
+      "win_rate": 0.518796992481203,
+      "locked_open_rate": 0.1086048454469507
+    },
+    {
+      "calendar_year": 2015,
+      "trades": 1216,
+      "symbols": 879,
+      "avg_net_return": 0.004287826285303009,
+      "median_net_return": -0.0015,
+      "win_rate": 0.4745065789473684,
+      "locked_open_rate": 0.10608552631578948
+    },
+    {
+      "calendar_year": 2016,
+      "trades": 1182,
+      "symbols": 847,
+      "avg_net_return": 0.005297094921326309,
+      "median_net_return": 0.0007026221122704026,
+      "win_rate": 0.5033840947546532,
+      "locked_open_rate": 0.08375634517766498
+    },
+    {
+      "calendar_year": 2017,
+      "trades": 1180,
+      "symbols": 832,
+      "avg_net_return": 0.002368627728423188,
+      "median_net_return": -0.0015,
+      "win_rate": 0.48389830508474574,
+      "locked_open_rate": 0.1135593220338983
+    },
+    {
+      "calendar_year": 2018,
+      "trades": 1213,
+      "symbols": 834,
+      "avg_net_return": -0.0007939681419343429,
+      "median_net_return": -0.006819148936170137,
+      "win_rate": 0.4179719703215169,
+      "locked_open_rate": 0.1236603462489695
+    },
+    {
+      "calendar_year": 2019,
+      "trades": 1219,
+      "symbols": 865,
+      "avg_net_return": 1.840269371854254e-05,
+      "median_net_return": -0.007382352941176449,
+      "win_rate": 0.43560295324036097,
+      "locked_open_rate": 0.12551271534044298
+    },
+    {
+      "calendar_year": 2020,
+      "trades": 1215,
+      "symbols": 857,
+      "avg_net_return": -0.0015895174914108202,
+      "median_net_return": -0.010612709832134302,
+      "win_rate": 0.4049382716049383,
+      "locked_open_rate": 0.13333333333333333
+    },
+    {
+      "calendar_year": 2021,
+      "trades": 1215,
+      "symbols": 911,
+      "avg_net_return": 0.0030721560989564255,
+      "median_net_return": -0.009462840079628441,
+      "win_rate": 0.4279835390946502,
+      "locked_open_rate": 0.13333333333333333
+    },
+    {
+      "calendar_year": 2022,
+      "trades": 1210,
+      "symbols": 842,
+      "avg_net_return": 0.0013659384400995568,
+      "median_net_return": -0.012264693490625587,
+      "win_rate": 0.4033057851239669,
+      "locked_open_rate": 0.1396694214876033
+    },
+    {
+      "calendar_year": 2023,
+      "trades": 1210,
+      "symbols": 903,
+      "avg_net_return": 0.0019410020701847064,
+      "median_net_return": -0.009758872746288337,
+      "win_rate": 0.412396694214876,
+      "locked_open_rate": 0.11900826446280992
+    },
+    {
+      "calendar_year": 2024,
+      "trades": 1210,
+      "symbols": 921,
+      "avg_net_return": 0.0028666104737599214,
+      "median_net_return": -0.017042895442359263,
+      "win_rate": 0.38925619834710745,
+      "locked_open_rate": 0.13553719008264462
+    },
+    {
+      "calendar_year": 2025,
+      "trades": 1215,
+      "symbols": 941,
+      "avg_net_return": -0.0017014241848094457,
+      "median_net_return": -0.01979787234042557,
+      "win_rate": 0.35802469135802467,
+      "locked_open_rate": 0.13333333333333333
+    },
+    {
+      "calendar_year": 2026,
+      "trades": 1210,
+      "symbols": 935,
+      "avg_net_return": 0.002832632225740798,
+      "median_net_return": -0.0032816994916231566,
+      "win_rate": 0.4479338842975207,
+      "locked_open_rate": 0.08512396694214876
+    }
+  ],
+  "splits": [
+    {
+      "split": "test_2023_2026",
+      "trades": 4845,
+      "avg_net_return": 0.0014814170870538694,
+      "median_net_return": -0.012961318051575908,
+      "win_rate": 0.4018575851393189,
+      "locked_open_rate": 0.11826625386996904
+    },
+    {
+      "split": "train_2011_2018",
+      "trades": 8915,
+      "avg_net_return": 0.003669227597152607,
+      "median_net_return": -0.0015,
+      "win_rate": 0.4887268648345485,
+      "locked_open_rate": 0.1055524397083567
+    },
+    {
+      "split": "validation_2019_2022",
+      "trades": 4859,
+      "avg_net_return": 0.0007155020177672968,
+      "median_net_return": -0.010145533141210526,
+      "win_rate": 0.4179872401728751,
+      "locked_open_rate": 0.1329491664951636
+    }
+  ],
+  "artifacts": [
+    "trades_full.csv",
+    "daily_optimistic.csv",
+    "daily_conservative_open.csv",
+    "annual_metrics.csv",
+    "split_metrics.csv",
+    "full_backtest.duckdb"
+  ]
+}

@@ -1,0 +1,22 @@
+# Raw and local-only data
+*.parquet
+*.duckdb
+*.db
+*.zip
+*.7z
+*.rar
+.env
+.venv/
+__pycache__/
+*.pyc
+
+# Personal and unrelated documents
+*.jpg
+*.jpeg
+*.pdf
+~$*
+
+# Logs and temporary files
+*.log
+.tmp/
+tmp/
