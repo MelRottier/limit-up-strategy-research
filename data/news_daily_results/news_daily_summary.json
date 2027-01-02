@@ -1,0 +1,49 @@
+{
+  "data": {
+    "daily_glob": "daily_data/*.parquet",
+    "ann_glob": "news_data/announcements/*.parquet",
+    "start": "2021-01-01",
+    "end": "2026-12-31"
+  },
+  "rules": {
+    "signal": "t日收盘后形成涨停候选，t+1日开盘执行",
+    "announcement_availability": "ann_date < signal_date，公告日期当天不使用",
+    "max_positions": 5,
+    "risk_filter": "news策略 risk_count_5d <= 3",
+    "cost": "15 bp，次日最低价跌破开盘价5%按-5%止损"
+  },
+  "baseline": {
+    "trades": 6970,
+    "days": 1394,
+    "avg_return": 0.0023683352586326284,
+    "median_return": -0.011098464491362701,
+    "win_rate": 0.412051649928264,
+    "non_compounded_return": 3.3014593505338823,
+    "compound_return": 14.104276545908524
+  },
+  "news": {
+    "trades": 6970,
+    "days": 1394,
+    "avg_return": -0.0029620283141652535,
+    "median_return": -0.011632024289482899,
+    "win_rate": 0.3954088952654232,
+    "non_compounded_return": -4.129067469946365,
+    "compound_return": -0.9896226689947321
+  },
+  "news_risk_veto": {
+    "trades": 6970,
+    "days": 1394,
+    "avg_return": 0.002512110293850662,
+    "median_return": -0.010389064475347707,
+    "win_rate": 0.41664275466284073,
+    "non_compounded_return": 3.501881749627821,
+    "compound_return": 17.698944183412934
+  },
+  "candidate_counts": {
+    "limit_up_candidates": 85786,
+    "baseline_trades": 6970,
+    "news_trades": 6970,
+    "news_risk_veto_trades": 6970,
+    "news_trade_days": 1394
+  }
+}
