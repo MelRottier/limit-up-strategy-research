@@ -1,0 +1,21 @@
+{
+  "cloud_full_sync": {
+    "source": "a-stock-quark stock/1m",
+    "years": "2011-2026",
+    "files": 1165,
+    "bytes": 40775521428,
+    "status": "saved_to_quark_cloud"
+  },
+  "local_execution_copy": {
+    "years": "2021-2026",
+    "files": 633,
+    "status": "downloaded_and_verified_by_parquet_reads",
+    "reason": "local disk capacity reserved for daily/news data and results"
+  },
+  "execution_experiment": {
+    "execution_rows": 115428,
+    "auction_unavailable_rate": 1.0,
+    "open_locked_rate": 0.06891742038326923,
+    "stop_unfilled_rate_among_triggers": 0.02166746499112451
+  }
+}
